@@ -4,7 +4,8 @@ Experiência interativa em 3D sobre o sistema digestório, feita para crianças 
 
 Projeto desenvolvido no âmbito do **BioDesign Inclusivo (FMU)**.
 
-**Acesse o protótipo publicado:** https://enzorossi11.github.io/jogodebiomedicinaFINAL/
+- **Repositório oficial:** [Bsalvo/jogodebiomedicina: jogo do projeto de IA](https://github.com/Bsalvo/jogodebiomedicina)
+- **Autor:** Bruno Salvo - RA 2025112838
 
 ![Capa](docs/prints/capa.png)
 
@@ -107,7 +108,7 @@ O projeto evoluiu de uma prova de conceito inicial para uma plataforma educacion
 
 1. Clone o repositório e acesse a pasta do projeto:
 ```bash
-git clone https://github.com/wellalvesb/jogodebiomedicina.git
+git clone https://github.com/Bsalvo/jogodebiomedicina.git
 cd jogodebiomedicina
 ```
 
@@ -181,6 +182,9 @@ jogodebiomedicina/
 
 ---
 
-## Créditos e Equipe
+## Autor e Créditos
 
-Projeto desenvolvido no contexto do **BioDesign Inclusivo (FMU)** a partir do repositório base [Bsalvo/jogodebiomedicina](https://github.com/Bsalvo/jogodebiomedicina), com contribuições de código, anatomia 3D, interface inclusiva e documentação por **Bruno Salvo (`Bsalvo`)**, **Enzo Rossi (`enzorossi11`)** e **Welton Alves (`wellalvesb`)**.
+- **Bruno Salvo** — **RA 2025112838**
+- **Repositório:** [Bsalvo/jogodebiomedicina: jogo do projeto de IA](https://github.com/Bsalvo/jogodebiomedicina)
+
+Projeto desenvolvido no contexto do **BioDesign Inclusivo (FMU)**.
