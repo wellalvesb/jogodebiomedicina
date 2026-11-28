@@ -5,7 +5,9 @@ Experiência interativa em 3D sobre o sistema digestório, feita para crianças 
 Projeto desenvolvido no âmbito do **BioDesign Inclusivo (FMU)**.
 
 - **Repositório oficial:** [Bsalvo/jogodebiomedicina: jogo do projeto de IA](https://github.com/Bsalvo/jogodebiomedicina)
-- **Autor:** Bruno Salvo - RA 2025112838
+- **Autores:**
+  - **Bruno Salvo** — RA 2025112838
+  - **Welton Alves** — RA 2025112821
 
 ![Capa](docs/prints/capa.png)
 
@@ -182,9 +184,10 @@ jogodebiomedicina/
 
 ---
 
-## Autor e Créditos
+## Autores e Créditos
 
 - **Bruno Salvo** — **RA 2025112838**
+- **Welton Alves** — **RA 2025112821**
 - **Repositório:** [Bsalvo/jogodebiomedicina: jogo do projeto de IA](https://github.com/Bsalvo/jogodebiomedicina)
 
 Projeto desenvolvido no contexto do **BioDesign Inclusivo (FMU)**.
